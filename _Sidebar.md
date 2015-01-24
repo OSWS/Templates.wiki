@@ -1,5 +1,4 @@
-## Documentation
-0.2.0
+## [0.2.0 Documentation](0.2.0)
 
 * [Templates](0.2.0-Templates)
 
