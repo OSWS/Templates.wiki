@@ -21,7 +21,7 @@
 			* [Doctype](0.2.0-el-Doctype)
 				* [doctypes](0.2.0-doctypes)
 	
-### Other methods and variables
+### Methods & Variables
 * [Templates.isSync](0.2.0-Templates#isSync)
 * [Templates.isAsync](0.2.0-Templates#isAsync)
 * [Templates._stringTemplate](0.2.0-Templates#_stringTemplate)
