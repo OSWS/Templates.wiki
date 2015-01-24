@@ -13,11 +13,11 @@
 		* [content](0.2.0-content)
 		* [Tag](0.2.0-el-Tag)
 			* [Single](0.2.0-el-Single)
-				* [singles](0.2.0-singles) `img` `meta`...
+				* [singles](0.2.0-singles)
 			* [Double](0.2.0-el-Double)
-				* [doubles](0.2.0-doubles) `div` `span` `body`...
+				* [doubles](0.2.0-doubles)
 			* [Doctype](0.2.0-el-Doctype)
-				* [doctypes](0.2.0-doctypes) `html`...
+				* [doctypes](0.2.0-doctypes)
 	
 ### Other methods and variables
 * [Templates.isSync](0.2.0-Templates#isSync)
