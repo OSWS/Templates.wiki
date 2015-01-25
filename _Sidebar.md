@@ -11,9 +11,9 @@
 ##### [about comments](0.2.0-theory-comments)
 ##### [about conditions](0.2.0-theory-conditions)
 
-* [Templates](0.2.0-Templates)
-
 ### What?
+
+* [Templates](0.2.0-Templates)
 
 #### Types and Interfaces
 * [TCallback](0.2.0-type-TCallback)
