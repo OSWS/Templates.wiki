@@ -2,14 +2,14 @@
 
 ### Theory
 
-#### [about doubles](0.2.0-theory-doubles)
-#### [about singles](0.2.0-theory-singles)
-#### [about doctypes](0.2.0-theory-doctypes)
-#### [about content](0.2.0-theory-content)
-#### [about attributes](0.2.0-theory-attributes)
-#### [about classes and id](0.2.0-theory-classes-and-id)
-#### [about comments](0.2.0-theory-comments)
-#### [about conditions](0.2.0-theory-conditions)
+##### [about doubles](0.2.0-theory-doubles)
+##### [about singles](0.2.0-theory-singles)
+##### [about doctypes](0.2.0-theory-doctypes)
+##### [about content](0.2.0-theory-content)
+##### [about attributes](0.2.0-theory-attributes)
+##### [about classes and id](0.2.0-theory-classes-and-id)
+##### [about comments](0.2.0-theory-comments)
+##### [about conditions](0.2.0-theory-conditions)
 
 * [Templates](0.2.0-Templates)
 
