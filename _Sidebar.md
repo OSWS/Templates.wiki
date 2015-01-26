@@ -9,16 +9,14 @@
 * [Extend?](0.2.2-u-extend)
 * Context?
 
-## Difinitions
-
-* [Templates](0.2.2-Templates)
+## Definitions
 
 ### Types
 
 * [TData](0.2.2-t-TData)
 * [TCallback](0.2.2-t-TCallback)
 * [TSelector](0.2.2-t-TSelector)
-* [TInjector](0.2.2-e-Prototype#TInjector)
+* [TInjector](0.2.2-e-Prototype#tinjector)
 
 ### Interfaces
 
@@ -26,6 +24,7 @@
 * [IContext](0.2.2-i-IContext)
 
 ### Elements
+
 * [Prototype](0.2.2-e-Prototype)
 	* [Content](0.2.2-e-Content)
 		* [content](0.2.2-content)
@@ -38,10 +37,10 @@
 				* [doctypes](0.2.2-doctypes)
 
 ### Methods
-* [Templates.isSync](0.2.2-Templates#isSync)
-* [Templates.isAsync](0.2.2-Templates#isAsync)
-* [Templates.asSync](0.2.2-Templates#asSync)
-* [Templates.asAsync](0.2.2-Templates#asAsync)
-* [Templates._stringTemplate](0.2.2-Templates#_stringTemplate)
-* [Templates.dataRender](0.2.2-Templates#dataRender)
-* [Templates.parseSelector](0.2.2-Templates#parseSelector)
+* [Templates.isSync](0.2.2-Templates#issync)
+* [Templates.isAsync](0.2.2-Templates#isasync)
+* [Templates.asSync](0.2.2-Templates#assync)
+* [Templates.asAsync](0.2.2-Templates#asasync)
+* [Templates._stringTemplate](0.2.2-Templates#_stringtemplate)
+* [Templates.dataRender](0.2.2-Templates#datarender)
+* [Templates.parseSelector](0.2.2-Templates#parseselector)
