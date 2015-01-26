@@ -1,44 +1,29 @@
-## [0.2.2 Documentation](0.2.2)
+# [0.2.2](0.2.2)
 
-### Usage
-
-* Elements?
-* Attributes?
-* Selector?
-* Content?
-* Render?
-* Data?
-* Sync&Async?
-* Extend?
-* Constructor?
-* Return?
-* Context?
-* Loops&Conditions?
-
-### Difinitions
+## Difinitions
 
 * [Templates](0.2.2-Templates)
 
-#### Types and Interfaces
-* [TCallback](0.2.2-type-TCallback)
-* [TData](0.2.2-type-TData)
-* [IContext](0.2.2-interface-IContext)
-* [IAttributes](0.2.2-interface-IAttributes)
-* [TSelector](0.2.2-type-TSelector)
+### Types and Interfaces
+* [TCallback](0.2.2-t-TCallback)
+* [TData](0.2.2-t-TData)
+* [IContext](0.2.2-i-IContext)
+* [IAttributes](0.2.2-i-IAttributes)
+* [TSelector](0.2.2-t-TSelector)
 
-#### Elements
-* [Prototype](0.2.2-el-Prototype)
-	* [Content](0.2.2-el-Content)
+### Elements
+* [Prototype](0.2.2-e-Prototype)
+	* [Content](0.2.2-e-Content)
 		* [content](0.2.2-content)
-		* [Tag](0.2.2-el-Tag)
-			* [Single](0.2.2-el-Single)
+		* [Tag](0.2.2-e-Tag)
+			* [Single](0.2.2-e-Single)
 				* [singles](0.2.2-singles)
-			* [Double](0.2.2-el-Double)
+			* [Double](0.2.2-e-Double)
 				* [doubles](0.2.2-doubles)
-			* [Doctype](0.2.2-el-Doctype)
+			* [Doctype](0.2.2-e-Doctype)
 				* [doctypes](0.2.2-doctypes)
-	
-#### Methods & Variables
+
+### Methods
 * [Templates.isSync](0.2.2-Templates#isSync)
 * [Templates.isAsync](0.2.2-Templates#isAsync)
 * [Templates.asSync](0.2.2-Templates#asSync)
