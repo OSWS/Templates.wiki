@@ -4,12 +4,17 @@
 
 * [Templates](0.2.2-Templates)
 
-### Types and Interfaces
-* [TCallback](0.2.2-t-TCallback)
+### Types
+
 * [TData](0.2.2-t-TData)
-* [IContext](0.2.2-i-IContext)
-* [IAttributes](0.2.2-i-IAttributes)
+* [TCallback](0.2.2-t-TCallback)
 * [TSelector](0.2.2-t-TSelector)
+* [TInjector](0.2.2-e-Prototype#TInjector)
+
+### Interfaces
+
+* [IAttributes](0.2.2-i-IAttributes)
+* [IContext](0.2.2-i-IContext)
 
 ### Elements
 * [Prototype](0.2.2-e-Prototype)
