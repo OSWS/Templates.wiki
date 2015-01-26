@@ -6,7 +6,7 @@
 * [Attributes?](0.2.2-u-attributes)
 * [Selector?](0.2.2-u-selector)
 * [Data?](0.2.2-u-data)
-* Extend?
+* [Extend?](0.2.2-u-extend)
 * Context?
 
 ## Difinitions
