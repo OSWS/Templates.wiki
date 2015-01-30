@@ -1,9 +1,5 @@
 # [0.2.3](0.2.3)
 
-[![GitHub version](https://badge.fury.io/gh/OSWS%2FOSWS-Templates.svg)](http://badge.fury.io/gh/OSWS%2FOSWS-Templates)
-[![npm version](https://badge.fury.io/js/osws-templates.svg)](http://badge.fury.io/js/osws-templates)
-[![Build Status](https://travis-ci.org/OSWS/OSWS-Templates.svg)](https://travis-ci.org/OSWS/OSWS-Templates)
-
 ## Usage
 
 * [Elements?](0.2.3-usage-elements)
