@@ -28,10 +28,10 @@
 ### Map
 
 * [Templates](0.2.7-Templates)
-    * [._jsContentRequire](0.2.7-Templates#_jsContentRequire) \[Node.js\]
-    * [.includeString](0.2.7-Templates#includeString) \[Node.js\]
-    * [.include](0.2.7-Templates#include) \[Node.js\]
-    * [.includeSync](0.2.7-Templates#includeSync) \[Node.js\]
+    * [._jsContentRequire](0.2.7-Templates#_jsContentRequire)
+    * [.includeString](0.2.7-Templates#includeString)
+    * [.include](0.2.7-Templates#include)
+    * [.includeSync](0.2.7-Templates#includeSync)
     * [.asSync](0.2.7-Templates#assync)
     * [.asAsync](0.2.7-Templates#asasync)
     * [.isSync](0.2.7-Templates#issync)
