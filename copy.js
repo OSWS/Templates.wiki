@@ -4,8 +4,8 @@ var fs = require('fs');
 var extra = require('fs.extra');
 
 var p = './';
-var source = '0.2.3';
-var target = '0.2.7';
+var source = '0.2.7';
+var target = '0.2.8';
 
 extra.copyRecursive(p + source, p + target, function (error) {
     console.log(source, '>', target);
