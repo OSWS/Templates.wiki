@@ -1,7 +1,8 @@
 #### Latest Stable Release
-* 0.2.8 [wiki](0.2.8) [repo](https://github.com/OSWS/OSWS-Templates/tree/0.2.8)
+* 0.3.0 [wiki](0.3.0) [repo](https://github.com/OSWS/OSWS-Templates/tree/0.3.0)
 
 #### Versions
+* 0.3.0 [wiki](0.3.0) [repo](https://github.com/OSWS/OSWS-Templates/tree/0.3.0)
 * 0.2.8 [wiki](0.2.8) [repo](https://github.com/OSWS/OSWS-Templates/tree/0.2.8)
 * 0.2.7 [wiki](0.2.7) [repo](https://github.com/OSWS/OSWS-Templates/tree/0.2.7)
 * 0.2.3 [wiki](0.2.3) [repo](https://github.com/OSWS/OSWS-Templates/tree/0.2.3)
