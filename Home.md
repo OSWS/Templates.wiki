@@ -1,8 +1,8 @@
 Slightly better than HTML.
 
-[![GitHub version](https://badge.fury.io/gh/OSWS%2FOSWS-Templates.svg)](http://badge.fury.io/gh/OSWS%2FOSWS-Templates)
-[![npm version](https://badge.fury.io/js/osws-templates.svg)](http://badge.fury.io/js/osws-templates)
-[![Build Status](https://travis-ci.org/OSWS/OSWS-Templates.svg)](https://travis-ci.org/OSWS/OSWS-Templates)
+[![GitHub version](https://badge.fury.io/gh/OSWS%2FTemplates.svg)](http://badge.fury.io/gh/OSWS%2FTemplates)
+[![npm version](https://badge.fury.io/js/oswst.svg)](http://badge.fury.io/js/oswst)
+[![Build Status](https://travis-ci.org/OSWS/Templates.svg)](https://travis-ci.org/OSWS/Templates)
 
 ---
 
