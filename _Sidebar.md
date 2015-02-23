@@ -11,8 +11,19 @@
 
 ## API
 
+Node.js:
 ```js
 var T = require('oswst');
+```
+
+Require.js:
+```js
+define(['oswst'], function(T) {});
+```
+
+`window`:
+```js
+var T = window.oswst(_, async);
 ```
 
 * [Templates](0.3.0-Templates)
